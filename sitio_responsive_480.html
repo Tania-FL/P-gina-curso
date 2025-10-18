@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sitio Web Responsive</title>
+
+  <style>
+  /* ======== ESTILOS NORMALES ======== */
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+  }
+  header {
+    background: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+  }
+  nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background: #444;
+  }
+  nav ul li {
+    margin: 0 10px;
+  }
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+  }
+  nav ul li a:hover {
+    background: #555;
+  }
+  section {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+  .card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  .card img {
+    width: 100%;
+    display: block;
+  }
+  .card-content {
+    padding: 10px;
+  }
+  footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+  }
+
+  /* ======== ESTILOS RESPONSIVE PARA <=480px ======== */
+  @media (max-width: 480px) {
+    html { font-size: 15px; }
+    body { line-height: 1.55; -webkit-text-size-adjust: 100%; overflow-x: hidden; }
+
+    header { padding: 8px 0; font-size: 1.2rem; }
+    nav ul { flex-direction: column; }
+    nav ul li { margin: 5px 0; text-align: center; }
+    section { padding: 15px; }
+
+    .grid {
+      grid-template-columns: 1fr !important;
+      gap: 1rem;
+    }
+    .card {
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    }
+    .card-content { padding: 12px; }
+
+    footer { font-size: 0.9rem; padding: 10px; }
+  }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Escuela de Danza</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#cursos">Cursos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <section id="inicio">
+    <h2>Bienvenida</h2>
+    <p>Este es el sitio de la Escuela de Danza. Aquí aprenderás Twerk, Bachata y Pole Dance con instructoras expertas. El diseño ahora es completamente adaptable para pantallas pequeñas de hasta 480px de ancho.</p>
+  </section>
+
+  <section id="cursos">
+    <h2>Nuestros Cursos</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="ima1.jpg" alt="Clase de Twerk">
+        <div class="card-content">
+          <h3>Twerk</h3>
+          <p>Clases de Twerk para todos los niveles.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="ima2.jpg" alt="Clase de Bachata">
+        <div class="card-content">
+          <h3>Bachata</h3>
+          <p>Aprende a bailar bachata con ritmo y estilo.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="ima3.jpg" alt="Clase de Pole Dance">
+        <div class="card-content">
+          <h3>Pole Dance</h3>
+          <p>Fortalece tu cuerpo y mejora tu flexibilidad.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Envíanos un mensaje a <strong>contacto@escueladanza.com</strong> o visítanos en nuestras redes sociales.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Escuela de Danza - Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

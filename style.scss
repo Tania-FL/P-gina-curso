@@ -1,0 +1,67 @@
+// =============================================
+// Studio TFB — estilos en SASS (SCSS syntax)
+// Mantiene la misma paleta y estructura
+// =============================================
+
+// Variables
+$primary: #e11d48;
+$secondary: #881337;
+$accent: #22d3ee;
+$dark: #0f172a;
+$light: #fff7fb;
+$muted: #94a3b8;
+$card: #ffffff;
+
+// Mixin responsive 480px
+@mixin mobile {
+  @media (max-width: 480px) {
+    @content;
+  }
+}
+
+// Base
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  font-family: 'Poppins', sans-serif;
+  color: $dark;
+  background: linear-gradient(180deg, #fff, #fff0f4 45%, #fff 100%);
+  line-height: 1.6;
+}
+a { text-decoration: none; }
+
+// Header
+header {
+  position: sticky; top: 0; z-index: 50;
+  background: linear-gradient(135deg, $primary, $secondary);
+  color: #fff; padding: .75rem 5%;
+  box-shadow: 0 6px 18px rgba(0,0,0,.15);
+
+  .header-container {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .logo {
+    display: flex; align-items: center; gap: .75rem;
+    font-weight: 800; font-size: 1.4rem;
+    i { color: $accent; }
+  }
+  nav {
+    ul { list-style: none; display: flex; gap: 1rem; }
+    a {
+      color: #fff; padding: .5rem .75rem; border-radius: 8px; font-weight: 600;
+      &:hover { background: rgba(255,255,255,.18); }
+    }
+  }
+}
+
+// Responsive 480px
+@include mobile {
+  header .header-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .6rem;
+  }
+  nav ul { flex-direction: column; gap: .5rem; }
+  .grid { grid-template-columns: 1fr !important; gap: 1rem; }
+}
